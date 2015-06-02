@@ -1,0 +1,1 @@
+github wikipage中添加图片
