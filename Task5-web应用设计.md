@@ -21,7 +21,7 @@
 仅涉及实际Web页面的设计和构建，并逐步把这些Web页面链接起来；应用于小型的Web应用。
 ## 组织方式：以矩阵结构组织内容，不同的授权获取不同的信息。
 ## 导航机制：
-![导航机制](http://img-storage.qiniudn.com/15-7-13/14457806.jpg)
+![导航机制](https://cloud.githubusercontent.com/assets/12514873/8646731/e0fddb06-2984-11e5-940f-7e45fd880ad7.png)
 
 #5、总结与展望
 ##总结：
