@@ -36,6 +36,14 @@
 与Apache的完美结合
 
 具有跨平台特点
+
+#三、通信协议
+本组项目采用 HTTP（HyperText Transfer Protocol）超文本传输协议 ，
+它支持客户/服务器模式(Client/Server)，具有简单快速、资源灵活多样、无连接、无状态、双向传输、支持高速缓存、支持代理的特点。
+生鲜食品交易系统要求生成订单，采用Session在访问期间在不同的页面间传输数据以解决HTTP协议无状态的问题，
+一个Session可以包括数次HTTP的请求和应答，
+比Cookie更简单更安全地在客户端与服务器之间保持状态。
+该Web应用中Session具有myCart,userInfo,shopInfo属性
 # 四、客户端技术
 CSS：控制页面布局及样式安排
 JavaScript/AJAX：与服务器异步通信
