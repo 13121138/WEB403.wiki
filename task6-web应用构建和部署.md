@@ -26,8 +26,13 @@ Web应用构建和部署
 
 一、Tomcat简介
 功能强大的Servlet/JSP服务器
+
 符合Servlet API规范2.3
+
 符合JSP规范1.2的JSP编译器和运行环境
+
 丰富的应用实例和Web历程
+
 与Apache的完美结合
+
 具有垮平台特点
