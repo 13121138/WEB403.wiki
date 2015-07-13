@@ -35,7 +35,13 @@
 
 与Apache的完美结合
 
-具有垮平台特点
+具有跨平台特点
+# 四、客户端技术
+CSS：控制页面布局及样式安排
+JavaScript/AJAX：与服务器异步通信
+# 五、服务端技术
+JSP：在静态html文件中嵌入Java语句，动态控制html页面显示
+Servlet：Web服务器或应用程序服务器的一部分，用于在发送的请求和响应之上提供网络服务，解码基于MIME的请求，格式化基于MIME的响应
 #六、应用开发框架
 JavaEE开发框架：按照MVC开发模式将模型，界面，控制分开
 jQueryWeb层开发框架：简化Html与JavaScript之间的操作
