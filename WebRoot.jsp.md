@@ -1,4 +1,5 @@
 //userRegister.jsp
+
 <`%@ page language="java" import="java.util.*" `
 
 `pageEncoding="utf-8" %>`
@@ -268,6 +269,7 @@
 `</html>`
 
 //userLogout.jsp
+
 `<%@ page language="java" import="java.util.*" pageEncoding="utf-8"%>`
 `<%`
 `String path = request.getContextPath();`
@@ -318,6 +320,7 @@
 `</html>`
 
 //changeUserInfo.jsp
+
 `<%@ page language="java" import="java.util.*" pageEncoding="utf-8"%>`
 `<%@ page isELIgnored="false" %>`
 `<%`
@@ -467,6 +470,7 @@
 `</html>`
 
 //userHomepage.jsp
+
 `<%@ page language="java" import="java.util.*" pageEncoding="utf-8"%>`
 `<%`
 `String path = request.getContextPath();`
