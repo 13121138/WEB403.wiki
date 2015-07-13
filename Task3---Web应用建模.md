@@ -11,3 +11,7 @@
 3.展示模型：描述Web页面展示形式，是导航对象和导航行为的最终体现。
 # 三、建模工具
  MagicUWE（UML_based Web Engineering）
+
+四、
+（一）UML用例图对全局功能建模
+![用例图](https://cloud.githubusercontent.com/assets/12514873/8646826/91846ea4-2985-11e5-9131-48c2b7b1d958.png)
