@@ -7,14 +7,21 @@
 6）系统具有很强的适应能力，并且便于维护和升级
 #4运行环境需求
 ##4.1软件运行环境
-操作系统	Win7
-浏览器	火狐
 
+<table>
+<tbody>
+<tr><td><em>浏览器</em></td><td><em>火狐 </em></td></tr>
+<tr><td>操作系统	</td><td>Win7</td></tr>
+</tbody>
+</table>
 ##4.2硬件运行环境
-      
-型号	个人PC机
-Cup	Rentinum dual-core E5200@2.50GHz
-内存	2GB
-硬盘	500GB
-网络接口	千兆网卡
-电源	310W
+<table>
+<tbody>
+<tr><td><em>型号</em></td><td><em>个人PC机 </em></td></tr>
+<tr><td>Cup</td><td>Rentinum dual-core E5200@2.50GHz</td></tr>
+<tr><td>内存</td><td>2GB</td></tr>
+<tr><td>硬盘</td><td>500GB</td></tr>
+<tr><td>网络接口</td><td>千兆网卡</td></tr>
+<tr><td>电源</td><td>310W</td></tr>
+</tbody>
+</table>
