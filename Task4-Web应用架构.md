@@ -14,6 +14,13 @@ C层：利用的是框架中的Filter、Servlet
 在数据层中使用的是Hibernate框架。Hibernate是一个开放源代码的对象关系映射框架，它对JDBC进行了非常轻量级的对象封装，使得Java程序员可以随心所欲的使用对象编程思维来操纵数据库。使用的目的是用框架处理繁复的Sql语句，对于关系数据库的操作变为面向对象。
 使用Spring架构，Spring是一个轻量级的控制反转(IoC)和面向切面(AOP)的容器框架。使用的优势为轻量、简单、可测试、松耦合，管理struts2与hibernate，使应用更加容易的维护与扩展。
 
+##b)集成架构
+集成架构是Web应用和外部系统或内部系统的集成。包括展示层面、应用逻辑层面、内容层面三个方面。
+展示层面，本应用的主界面：
+![主界面](https://cloud.githubusercontent.com/assets/12514873/8645659/e16d8fc2-297b-11e5-936d-864aee158332.jpg)
+
+登录界面：
+![登录界面](https://cloud.githubusercontent.com/assets/12514873/8645641/cc520398-297b-11e5-8a07-8280cc9e294a.png)
 店铺注册：
 ![](https://cloud.githubusercontent.com/assets/12514873/8646740/f295a92a-2984-11e5-9e16-57dcddb3c1a4.png)
 商品信息：
