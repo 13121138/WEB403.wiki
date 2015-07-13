@@ -47,7 +47,7 @@ String basePath = request.getScheme()+"://"+request.getServerName()+":"+request.
   </body>
 </html>
 
-<shopHomePage />
+
 
 <%@ page language="java" import="java.util.*" pageEncoding="utf-8"%>
 <%
