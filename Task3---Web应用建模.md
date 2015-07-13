@@ -29,10 +29,11 @@
 #八、适应性建模
 根据用户上下文特性，给用户提供合适的展示
 ##1.静态建模------不同上下文不同模型
-https://cloud.githubusercontent.com/assets/12514899/8648700/572d6980-2995-11e5-8dfe-4ea5f9589753.png
+![静态建模](https://cloud.githubusercontent.com/assets/12514899/8648700/572d6980-2995-11e5-8dfe-4ea5f9589753.png)
 ##2.动态建模------一个模型加适应性规则
 例如可以根据顾客的交易历史来为其推荐店铺。
-  https://cloud.githubusercontent.com/assets/12514899/8648678/20e11b6a-2995-11e5-905d-a735844d0c25.png
+ ![动态建模]( https://cloud.githubusercontent.com/assets/12514899/8648678/20e11b6a-2995-11e5-905d-a735844d0c25.png)
+
 
 #九、总结
 本文通过UWE综合建模工具，给出了本系统在层、方面、阶段和适应性4个方面的简化的、
