@@ -1,8 +1,8 @@
-import web.work.model.Customer;
+`import web.work.model.Customer;
 import web.work.model.Shop;
 import wob.work.util.CheckInfo;
 import wob.work.util.RsponseConstant;
-`
+
 public class ShopHandleServlet extends HttpServlet {
 
 	public void doGet(HttpServletRequest request, HttpServletResponse response)
