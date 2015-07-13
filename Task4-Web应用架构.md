@@ -8,3 +8,9 @@ MVC 分层同时也简化了分组开发。不同的开发人员可同时开发�
 M层：定义了一些实体类：买家、卖家、商品、商铺、订单、管理员。
 V层：主要是买家可见的界面，其中包括注册、登录、首页、订单、店铺、商品详细信息等界面，便于买家与系统进行交互。
 C层：利用的是框架中的Filter、Servlet
+
+
+店铺注册：
+![](https://cloud.githubusercontent.com/assets/12514873/8646740/f295a92a-2984-11e5-9e16-57dcddb3c1a4.png)
+商品信息：
+![](https://cloud.githubusercontent.com/assets/12514873/8646757/0f9ac2da-2985-11e5-9219-2216c53db692.png)
