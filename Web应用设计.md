@@ -15,10 +15,16 @@
 五、应该遵循的基本原则
 
 网站首页雏形：
+店铺登陆
 ![店铺登陆](http://img-storage.qiniudn.com/15-7-11/6797479.jpg)
+店铺注册
 ![店铺注册](http://img-storage.qiniudn.com/15-7-11/64047622.jpg)
+店铺主页
 ![店铺主页](http://img-storage.qiniudn.com/15-7-11/14720171.jpg)
+用户注册
 ![用户注册](http://img-storage.qiniudn.com/15-7-11/48605745.jpg)
+用户登录
+![用户登录](https://cloud.githubusercontent.com/assets/12514873/8645641/cc520398-297b-11e5-8a07-8280cc9e294a.png)
 
 
 
