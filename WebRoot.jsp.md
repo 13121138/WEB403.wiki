@@ -16,13 +16,13 @@
 `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 `
 
 `Transitional//EN">`
-`<html>`
-  `<head>`
-    `<base href="<%=basePath%>">`
+<html>
+  <head>
+    <base href="<%=basePath%>">
     
-    `<title>My JSP 'userRegister.jsp' starting `
+    <title>My JSP 'userRegister.jsp' starting 
 
-`page</title>`
+page</title>
     
 	`<meta http-equiv="pragma" content="no-`
 
