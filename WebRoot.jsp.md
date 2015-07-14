@@ -1,9 +1,11 @@
 //userRegister.jsp
 
 `<%@ page language="java" import="java.util.*" pageEncoding="utf-8" %>
+
 <%@ page isELIgnored="false" %>
 <%
 String path = request.getContextPath();
+
 String basePath = request.getScheme()+"://"+request.getServerName()+":"+request.getServerPort()+path+"/";
 %>
 
@@ -116,9 +118,11 @@ String basePath = request.getScheme()+"://"+request.getServerName()+":"+request.
 `
 
 //userLogout.jsp
+
 `<%@ page language="java" import="java.util.*" pageEncoding="utf-8"%>
 <%
 String path = request.getContextPath();
+
 String basePath = request.getScheme()+"://"+request.getServerName()+":"+request.getServerPort()+path+"/";
 %>
 
@@ -167,7 +171,9 @@ String basePath = request.getScheme()+"://"+request.getServerName()+":"+request.
 `
 
 //changeUserInfo.jsp
+
 `<%@ page language="java" import="java.util.*" pageEncoding="utf-8"%>
+
 <%@ page isELIgnored="false" %>
 <%
 String path = request.getContextPath();
@@ -317,9 +323,12 @@ String basePath = request.getScheme()+"://"+request.getServerName()+":"+request.
 `
 
 //userHomepage.jsp
+
 `<%@ page language="java" import="java.util.*" pageEncoding="utf-8"%>
+
 <%
 String path = request.getContextPath();
+
 String basePath = request.getScheme()+"://"+request.getServerName()+":"+request.getServerPort()+path+"/";
 %>
 
