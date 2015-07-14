@@ -24,6 +24,7 @@ C层：利用的是框架中的Filter、Servlet
 登录界面：
 ![登录界面](https://cloud.githubusercontent.com/assets/12514873/8645641/cc520398-297b-11e5-8a07-8280cc9e294a.png)
 注册界面：
+![](http://img-storage.qiniudn.com/15-7-14/57488488.jpg)
 ![注册界面](http://img-storage.qiniudn.com/15-7-14/57488488.jpg)
 
 店铺登陆：
