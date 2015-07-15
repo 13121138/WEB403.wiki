@@ -78,5 +78,11 @@ jQueryWeb层开发框架：简化Html与JavaScript之间的操作
 安装与测试交付包；
 交付前建立支持制度；
 先改正有缺陷的Web应用，然后再交付。
+#九、准备工作
+工具：windows操作系统、jdk、eclipse、Tomcat，Mysql
+操作：在windows操作系统上安装jdk、tomcat、Mysql、eclipse，配置JAVA_HOME，Path，CLASSPATH；配置tomat/conf目录下server.xml，指明端口号8080
+#十、应用部署
+1.把应用目录拷贝到$TOMCAT_HOME/webapps/目录下面，Tomcat为根据目录结构，自动分配一个context
+2.把应用的.war包拷贝到$TOMCAT_HOME/webapps/目录下面,Tomcat会根据.war包的目录结构，展开此运行包，分配context构成运行环境
 #十一、数据库部署
 配置Mysql数据库连接（mysql-connector-java-5.0.7-bin.jar)
