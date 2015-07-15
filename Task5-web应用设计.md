@@ -16,10 +16,13 @@
 ![店铺主页](https://cloud.githubusercontent.com/assets/12514873/8646757/0f9ac2da-2985-11e5-9219-2216c53db692.png)
 ###用户主页：
 ![用户主页](http://img-storage.qiniudn.com/15-7-13/56359630.jpg)
+###用户:
+![](https://cloud.githubusercontent.com/assets/12514873/8645641/cc520398-297b-11e5-8a07-8280cc9e294a.png)
+![](http://img-storage.qiniudn.com/15-7-16/15468334.jpg)
 
-页面布局设计主要采用DIV+CSS页面样式设计
-CSS用于控制Web页面样式
-DIV元素用来为HTML文档内大块内容提供结构和背景的元素
+* 页面布局设计主要采用DIV+CSS页面样式设计
+* CSS用于控制Web页面样式
+* DIV元素用来为HTML文档内大块内容提供结构和背景的元素
 
 
 #3、内容设计
