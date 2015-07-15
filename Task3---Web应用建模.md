@@ -16,7 +16,7 @@
 （一）UML用例图对全局功能建模
 ![用例图](https://cloud.githubusercontent.com/assets/12514873/8646826/91846ea4-2985-11e5-9131-48c2b7b1d958.png)
 （二）通过UML activity对部分负责业务逻辑的用例进行精化
-![Modify goods information](http://img-storage.qiniudn.com/15-7-15/7339362.jpg)
+![用例图](http://img-storage.qiniudn.com/15-7-15/7339362.jpg)
 #五、内容建模
 ##1.静态建模------类图
 ![类图](http://img-storage.qiniudn.com/15-7-13/18475998.jpg)
