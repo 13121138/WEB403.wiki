@@ -15,8 +15,8 @@
 #四、功能需求建模
 （一）UML用例图对全局功能建模
 ![用例图](https://cloud.githubusercontent.com/assets/12514873/8646826/91846ea4-2985-11e5-9131-48c2b7b1d958.png)
-（二）通过UML activity对部分负责业务逻辑的用例进行精化
-![Modify goods information](http://img-storage.qiniudn.com/15-7-15/7339362.jpg)
+（二）通过UML activity对部分负责业务逻辑的用例进行精化``
+![Modify goods information](http://img-storage.qiniudn.com/15-7-15/7339362.jpg)``
 ![register](http://img-storage.qiniudn.com/15-7-15/68962642.jpg)
 ![make comments](http://img-storage.qiniudn.com/15-7-15/42682357.jpg)
 ![maintain database](http://img-storage.qiniudn.com/15-7-15/98644881.jpg)
