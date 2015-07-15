@@ -32,6 +32,7 @@ C层：利用的是框架中的Filter、Servlet
 ![](https://cloud.githubusercontent.com/assets/12514873/8646740/f295a92a-2984-11e5-9e16-57dcddb3c1a4.png)
 商品信息：
 ![](https://cloud.githubusercontent.com/assets/12514873/8646757/0f9ac2da-2985-11e5-9219-2216c53db692.png)
-面向数据的架构
+面向数据的架构:
+
 本应用利用以数据库为中心的架构，将数据以实体的形式存储到数据库中，通过Web扩展或应用服务器进行访问，这种架构很成熟、应用很广，且易于实现。结构图见图4。
 ![架构](http://img-storage.qiniudn.com/15-7-15/31867071.jpg)
